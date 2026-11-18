@@ -9,16 +9,14 @@
 
 ## O projektu
 
-SN&US (Simply New & United Security) is a fictional
-cybersecurity company developed as part of a college
-project. The project explores modern information
-security, focusing on digital infrastructure protection,
-risk management and cybersecurity practices.
+SN&US (Simply New & United Security) je podjetje za kibernetsko varnost. 
+Projekt raziskuje sodobno informacijsko
+varnost, s poudarkom na zaščiti digitalne infrastrukture,
+upravljanju tveganj in praksah kibernetske varnosti.
 
-This Wiki serves as the central documentation hub
-for the SN&US project, providing information about
-its structure, technical concepts, security practices
-and proposed solutions.
+
+Ta Wiki služi kot osrednje dokumentacijsko središče za projekt SN&US in zagotavlja informacije o njegovi strukturi,
+tehničnih konceptih, varnostnih praksah in predlaganih rešitvah.
 
 ---
 
